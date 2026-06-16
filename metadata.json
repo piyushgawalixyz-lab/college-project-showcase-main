@@ -1,0 +1,6 @@
+{
+  "name": "Transit Prediction & Traffic Dashboard",
+  "description": "An AI-powered urban transit prediction system simulating delay models, passenger crowd congestion, and optimal route dispatching using machine learning simulations and Gemini optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
